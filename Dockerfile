@@ -19,7 +19,7 @@ RUN apk add --no-cache \
 ### SNAPCLIENT ###
 RUN git clone https://github.com/snapcast/snapcast.git /snapcast \
     && cd snapcast \
-    && git checkout 4fed179e177b251c67326e7b62a25c8d8fb2d1a9
+    && git checkout c7cba4e10e02f165ad4d45dc9b2d379cf0e46264
 
 WORKDIR /snapcast
 RUN cmake -S . -B build \

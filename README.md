@@ -54,7 +54,7 @@ docker run -d --rm --net host --device /dev/snd \
 
 ## Notes
 
-- Based on current Alpine version 3:23
+- Based on current Alpine version 3.24.4
 - Final image size is ~27 MB
 - `s6-overlay` is used as `init` system
   - `s6-rc` with configured dependencies is used to start all services. `snapclient` should start as last
